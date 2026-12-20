@@ -1,0 +1,78 @@
+{
+  "tono_actual": "almeja",
+  "catalogo": "Comex ColorLife 2.0 — Familia Grises (311 a 316)",
+  "tonos": {
+    "platino": {
+      "nombre": "Platino",
+      "codigo_comex": "315-01",
+      "hex": "#DADEDE",
+      "rgb": [218, 222, 222],
+      "nivel": "Gris extra claro (casi blanco frío)",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    },
+    "limosh": {
+      "nombre": "Limosh",
+      "codigo_comex": "312-01",
+      "hex": "#DDDCDC",
+      "rgb": [221, 220, 220],
+      "nivel": "Gris extra claro neutro (humo suave)",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    },
+    "almeja": {
+      "nombre": "Almeja",
+      "codigo_comex": "315-02",
+      "hex": "#BBC3C7",
+      "rgb": [187, 195, 199],
+      "nivel": "Gris claro equilibrado con sutil subtono fresco (tono aplicado por defecto)",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    },
+    "espatula": {
+      "nombre": "Espátula",
+      "codigo_comex": "312-02",
+      "hex": "#C0BFC1",
+      "rgb": [192, 191, 193],
+      "nivel": "Gris claro neutro puro (sin subtono azulado ni cálido)",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    },
+    "sombras": {
+      "nombre": "Sombras",
+      "codigo_comex": "313-02",
+      "hex": "#BFC3C5",
+      "rgb": [191, 195, 197],
+      "nivel": "Gris claro perla / nube",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    },
+    "alpacci": {
+      "nombre": "Alpacci",
+      "codigo_comex": "K5-06",
+      "hex": "#D2CDC6",
+      "rgb": [210, 205, 198],
+      "nivel": "Gris claro cálido / greige suave (combina con piso beige)",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    },
+    "alambre": {
+      "nombre": "Alambre",
+      "codigo_comex": "315-03",
+      "hex": "#9BA5AA",
+      "rgb": [155, 165, 170],
+      "nivel": "Gris claro-medio (mayor resistencia visual al polvo y pisadas)",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    },
+    "clavo": {
+      "nombre": "Clavo",
+      "codigo_comex": "314-03",
+      "hex": "#9EA4A8",
+      "rgb": [158, 164, 168],
+      "nivel": "Gris claro-medio neutro tipo cemento pulido claro",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    },
+    "cemento": {
+      "nombre": "Cemento / Relámpago",
+      "codigo_comex": "313-04",
+      "hex": "#878D92",
+      "rgb": [135, 141, 146],
+      "nivel": "Gris medio arquitectónico (alto contraste con muros blancos)",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    }
+  }
+}
