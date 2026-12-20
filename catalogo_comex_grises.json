@@ -1,5 +1,5 @@
 {
-  "tono_actual": "almeja",
+  "tono_actual": "cemento",
   "catalogo": "Comex ColorLife 2.0 — Familia Grises (311 a 316)",
   "tonos": {
     "platino": {
@@ -23,7 +23,7 @@
       "codigo_comex": "315-02",
       "hex": "#BBC3C7",
       "rgb": [187, 195, 199],
-      "nivel": "Gris claro equilibrado con sutil subtono fresco (tono aplicado por defecto)",
+      "nivel": "Gris claro equilibrado con sutil subtono fresco",
       "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
     },
     "espatula": {
@@ -66,12 +66,44 @@
       "nivel": "Gris claro-medio neutro tipo cemento pulido claro",
       "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
     },
+    "cencerro": {
+      "nombre": "Cencerro",
+      "codigo_comex": "312-04",
+      "hex": "#89898E",
+      "rgb": [137, 137, 142],
+      "nivel": "Gris cemento neutro-cálido (piedra / concreto natural)",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    },
     "cemento": {
       "nombre": "Cemento / Relámpago",
       "codigo_comex": "313-04",
       "hex": "#878D92",
       "rgb": [135, 141, 146],
-      "nivel": "Gris medio arquitectónico (alto contraste con muros blancos)",
+      "nivel": "Gris cemento clásico equilibrado (alto contraste con muros blancos)",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    },
+    "varilla": {
+      "nombre": "Varilla",
+      "codigo_comex": "314-04",
+      "hex": "#878E94",
+      "rgb": [135, 142, 148],
+      "nivel": "Gris cemento medio pizarra",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    },
+    "tornillo": {
+      "nombre": "Tornillo",
+      "codigo_comex": "315-04",
+      "hex": "#838E95",
+      "rgb": [131, 142, 149],
+      "nivel": "Gris cemento acero / industrial (subtono frío)",
+      "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
+    },
+    "ceniza": {
+      "nombre": "Ceniza",
+      "codigo_comex": "314-05",
+      "hex": "#5C6064",
+      "rgb": [92, 96, 100],
+      "nivel": "Gris cemento oscuro / Oxford suave (un nivel más profundo que Cemento 313-04)",
       "acabado_recomendado": "Esmalte acrílico o poliuretano semimate para tráfico peatonal"
     }
   }
